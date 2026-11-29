@@ -1,8 +1,8 @@
 #EXTM3U
-#PLAYLIST: The TV App - November 29, 2026 at 05:30 AM EST
-# Total categories: 18
-# Total events: 25
-# Working streams: 25
+#PLAYLIST: The TV App - November 29, 2026 at 06:30 AM EST
+# Total categories: 21
+# Total events: 31
+# Working streams: 30
 
 #EXTINF:-1 tvg-id="" tvg-name="1 Pix Media" tvg-logo="https://is.gd/trrPai" group-title="1 Pix Media",Brought to you by 1 Pix Media
 http://1pixmedia.better-than.tv/video.mp4
@@ -19,14 +19,29 @@ http://193.47.62.41/hls/viii.m3u8|referer=http://www.fawanews.sc/|user-agent=Moz
 #EXTINF:-1 tvg-id="Cross_Country_Skiing_World_Cup" tvg-name="Cross Country Skiing World Cup" tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg" group-title="Cross-country skiing",Cross Country Skiing World Cup [4:45 AM ET]
 http://193.47.62.44/hls/BEEEAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="ADO_Den_Haag_vs_FC_Utrecht" tvg-name="ADO Den Haag vs FC Utrecht" tvg-logo="https://pbs.twimg.com/profile_images/1858829033355493376/MyVA18Zj_400x400.jpg" group-title="Dutch Eredivisie",ADO Den Haag vs FC Utrecht [7:15 AM ET]
+#EXTINF:-1 tvg-id="Slavia_Prague_vs_Ostrava" tvg-name="Slavia Prague vs Ostrava" tvg-logo="https://pbs.twimg.com/profile_images/2004812101609459712/wwGcHUru_400x400.jpg" group-title="Czech Chance Liga",Slavia Prague vs Ostrava [8:00 AM ET]
+http://193.47.62.41/hls/RR111AA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="ADO_Den_Haag_vs_FC_Utrecht___CH_2" tvg-name="ADO Den Haag vs FC Utrecht - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1858829033355493376/MyVA18Zj_400x400.jpg" group-title="Dutch Eredivisie",ADO Den Haag vs FC Utrecht - CH 2 [7:15 AM ET]
+https://www.rtmpcdn.com/live/a974c9d6-e742-4eeb-8c3f-06988af2861a.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="ADO_Den_Haag_vs_FC_Utrecht___CH_1" tvg-name="ADO Den Haag vs FC Utrecht - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/1858829033355493376/MyVA18Zj_400x400.jpg" group-title="Dutch Eredivisie",ADO Den Haag vs FC Utrecht - CH 1 [7:15 AM ET]
 http://193.47.62.41/hls/D222.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Swansea_City_vs_Cardiff_City" tvg-name="Swansea City vs Cardiff City" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Swansea City vs Cardiff City [8:00 AM ET]
+http://193.47.62.41/hls/RR111A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Goa_vs_Kerala_Blasters" tvg-name="Goa vs Kerala Blasters" tvg-logo="https://pbs.twimg.com/profile_images/2105656126155198464/NyaL6m2J_400x400.jpg" group-title="India ISL League",Goa vs Kerala Blasters [7:30 AM ET]
 http://193.47.62.41/hls/D222AAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Udinese_vs_Fiorentina" tvg-name="Udinese vs Fiorentina" tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="Italy Serie A",Udinese vs Fiorentina [7:30 AM ET]
+#EXTINF:-1 tvg-id="Udinese_vs_Fiorentina___CH_2" tvg-name="Udinese vs Fiorentina - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="Italy Serie A",Udinese vs Fiorentina - CH 2 [7:30 AM ET]
+https://www.rtmpcdn.com/live/01f54d16-2dda-4310-9f0b-b43d246b033e.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Udinese_vs_Fiorentina___CH_1" tvg-name="Udinese vs Fiorentina - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="Italy Serie A",Udinese vs Fiorentina - CH 1 [7:30 AM ET]
 http://193.47.62.41/hls/D222AAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Shabana_vs_Ulinzi_Stars" tvg-name="Shabana vs Ulinzi Stars" tvg-logo="https://pbs.twimg.com/profile_images/1546980409699102720/gU1veo3__400x400.jpg" group-title="Kenya Premier League",Shabana vs Ulinzi Stars [6:30 AM ET]
+http://193.47.62.41/hls/FUUUUAAAAAAQQQQa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="MotoGP_Grand_Prix_of_Valencia" tvg-name="MotoGP Grand Prix of Valencia" tvg-logo="https://pbs.twimg.com/profile_images/1858245091661324288/g97T9wjl_400x400.jpg" group-title="MotoGP",MotoGP Grand Prix of Valencia [4:30 AM ET]
 http://193.47.62.41/hls/FRFRFRV.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -40,17 +55,20 @@ http://193.47.62.41/hls/DSSSAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=
 #EXTINF:-1 tvg-id="Orenburg_vs_Rodina_Moscow" tvg-name="Orenburg vs Rodina Moscow" tvg-logo="https://pbs.twimg.com/profile_images/1545782175299141632/ppDZ15zM_400x400.jpg" group-title="Russia Premier League",Orenburg vs Rodina Moscow [6:00 AM ET]
 http://193.47.62.41/hls/XAXAXAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Tampines_vs_FC_Jurong" tvg-name="Tampines vs FC Jurong" tvg-logo="https://pbs.twimg.com/profile_images/2100153089596772352/6HafEL9x_400x400.png" group-title="Singapore Premier League",Tampines vs FC Jurong [7:30 AM ET]
-http://193.47.62.41/hls/D222A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Young_Lions_vs_Lion_City" tvg-name="Young Lions vs Lion City" tvg-logo="https://pbs.twimg.com/profile_images/2100153089596772352/6HafEL9x_400x400.png" group-title="Singapore Premier League",Young Lions vs Lion City [7:30 AM ET]
 http://193.47.62.41/hls/D222AAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Tampines_vs_FC_Jurong" tvg-name="Tampines vs FC Jurong" tvg-logo="https://pbs.twimg.com/profile_images/2100153089596772352/6HafEL9x_400x400.png" group-title="Singapore Premier League",Tampines vs FC Jurong [7:30 AM ET]
+http://193.47.62.41/hls/D222A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Sukhothai_vs_Bangkok_Utd" tvg-name="Sukhothai vs Bangkok Utd" tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="Thailand Thai league 1",Sukhothai vs Bangkok Utd [7:00 AM ET]
 http://193.47.62.41/hls/D111.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Ayutthaya_Utd_vs_Rayong_FC" tvg-name="Ayutthaya Utd vs Rayong FC" tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="Thailand Thai league 1",Ayutthaya Utd vs Rayong FC [7:30 AM ET]
 http://193.47.62.41/hls/D222AA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Port_FC_vs_Prachuap" tvg-name="Port FC vs Prachuap" tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="Thailand Thai league 1",Port FC vs Prachuap [8:00 AM ET]
+http://193.47.62.41/hls/RR111.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Pendikspor_vs_Igdir_FK" tvg-name="Pendikspor vs Igdir FK" tvg-logo="https://pbs.twimg.com/profile_images/1640292682609180674/tVFOSQj3_400x400.jpg" group-title="Turkey Lig 1",Pendikspor vs Igdir FK [6:30 AM ET]
 http://193.47.62.41/hls/XAXAXAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -61,19 +79,16 @@ http://193.47.62.41/hls/XAXAXAQQQQQ.m3u8|referer=http://www.fawanews.sc/|user-ag
 #EXTINF:-1 tvg-id="Kryvbas_vs_Veres_Rivne" tvg-name="Kryvbas vs Veres-Rivne" tvg-logo="https://pbs.twimg.com/profile_images/840207581444464640/O24jzJBh_400x400.jpg" group-title="Ukraine Premier League",Kryvbas vs Veres-Rivne [7:00 AM ET]
 http://193.47.62.41/hls/D111AA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Epitsentr_vs_LNZ_Cherkasy" tvg-name="Epitsentr vs LNZ Cherkasy" tvg-logo="https://pbs.twimg.com/profile_images/840207581444464640/O24jzJBh_400x400.jpg" group-title="Ukraine Premier League",Epitsentr vs LNZ Cherkasy [7:00 AM ET]
-http://193.47.62.41/hls/D111A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Termez_Surkhon_vs_Lokomotiv_Tashkent" tvg-name="Termez Surkhon vs Lokomotiv Tashkent" tvg-logo="https://pbs.twimg.com/profile_images/1878090348724965376/THHy_3on_400x400.jpg" group-title="Uzbekistan Super League",Termez Surkhon vs Lokomotiv Tashkent [5:00 AM ET]
 http://193.47.62.41/hls/XAXAXA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Sogdiana_vs_Navbahor_Namangan" tvg-name="Sogdiana vs Navbahor Namangan" tvg-logo="https://pbs.twimg.com/profile_images/1878090348724965376/THHy_3on_400x400.jpg" group-title="Uzbekistan Super League",Sogdiana vs Navbahor Namangan [7:00 AM ET]
-http://193.47.62.41/hls/D111AAAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Nasaf_Qarshi_vs_OKMK" tvg-name="Nasaf Qarshi vs OKMK" tvg-logo="https://pbs.twimg.com/profile_images/1878090348724965376/THHy_3on_400x400.jpg" group-title="Uzbekistan Super League",Nasaf Qarshi vs OKMK [7:00 AM ET]
 http://193.47.62.41/hls/D111AAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Andijan_vs_Bunyodkor" tvg-name="Andijan vs Bunyodkor" tvg-logo="https://pbs.twimg.com/profile_images/1878090348724965376/THHy_3on_400x400.jpg" group-title="Uzbekistan Super League",Andijan vs Bunyodkor [7:00 AM ET]
+#EXTINF:-1 tvg-id="Sogdiana_vs_Navbahor_Namangan" tvg-name="Sogdiana vs Navbahor Namangan" tvg-logo="https://pbs.twimg.com/profile_images/1878090348724965376/THHy_3on_400x400.jpg" group-title="Uzbekistan Super League",Sogdiana vs Navbahor Namangan [7:15 AM ET]
+http://193.47.62.41/hls/D111AAAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Andijan_vs_Bunyodkor" tvg-name="Andijan vs Bunyodkor" tvg-logo="https://pbs.twimg.com/profile_images/1878090348724965376/THHy_3on_400x400.jpg" group-title="Uzbekistan Super League",Andijan vs Bunyodkor [7:15 AM ET]
 http://193.47.62.41/hls/D111AAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Thanh_Hoa_vs_Truong_Tuoi_Dong_Nai" tvg-name="Thanh Hoa vs Truong Tuoi Dong Nai" tvg-logo="https://pbs.twimg.com/profile_images/720539064781262848/q0CEFj5f_400x400.jpg" group-title="Vietnam V League",Thanh Hoa vs Truong Tuoi Dong Nai [6:00 AM ET]
