@@ -1,8 +1,8 @@
 #EXTM3U
-#PLAYLIST: The TV App - November 29, 2026 at 01:00 PM EST
+#PLAYLIST: The TV App - November 29, 2026 at 01:30 PM EST
 # Total categories: 41
-# Total events: 82
-# Working streams: 73
+# Total events: 88
+# Working streams: 79
 
 #EXTINF:-1 tvg-id="" tvg-name="1 Pix Media" tvg-logo="https://is.gd/trrPai" group-title="1 Pix Media",Brought to you by 1 Pix Media
 http://1pixmedia.better-than.tv/video.mp4
@@ -10,8 +10,14 @@ http://1pixmedia.better-than.tv/video.mp4
 #EXTINF:-1 tvg-id="Salzburg_vs_LASK" tvg-name="Salzburg vs LASK" tvg-logo="https://pbs.twimg.com/profile_images/1851617615753498624/riLhZ_Rx_400x400.jpg" group-title="Austria Bundesliga",Salzburg vs LASK [12:00 PM ET]
 http://193.47.62.41/hls/3DDDAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="Austria_vs_Cyprus" tvg-name="Austria vs Cyprus" tvg-logo="https://pbs.twimg.com/profile_images/2065452076625174528/4EuZY8eP.jpg" group-title="Basketball World Cup",Austria vs Cyprus [1:00 PM ET]
+http://193.47.62.41/hls/aafffaa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
 #EXTINF:-1 tvg-id="Spain_vs_Greece" tvg-name="Spain vs Greece" tvg-logo="https://pbs.twimg.com/profile_images/2065452076625174528/4EuZY8eP.jpg" group-title="Basketball World Cup",Spain vs Greece [1:00 PM ET]
 http://193.47.62.41/hls/aafff.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Serbia_vs_Italy" tvg-name="Serbia vs Italy" tvg-logo="https://pbs.twimg.com/profile_images/2065452076625174528/4EuZY8eP.jpg" group-title="Basketball World Cup",Serbia vs Italy [2:00 PM ET]
+http://193.47.62.41/hls/aafffa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Virton_vs_Dender" tvg-name="Virton vs Dender" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Belgium Challenger Pro League",Virton vs Dender [11:00 AM ET]
 http://193.47.62.41/hls/J777AAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -79,14 +85,17 @@ https://www.rtmpcdn.com/live/1563f4f7-e59f-481c-b3ef-a3bc97a4678b.m3u8|referer=h
 #EXTINF:-1 tvg-id="PEC_Zwolle_vs_AZ_Alkmaar" tvg-name="PEC Zwolle vs AZ Alkmaar" tvg-logo="https://pbs.twimg.com/profile_images/1858829033355493376/MyVA18Zj_400x400.jpg" group-title="Dutch Eredivisie",PEC Zwolle vs AZ Alkmaar [11:45 AM ET]
 http://193.47.62.41/hls/H3333A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Arsenal_vs_Manchester_City___CH_2" tvg-name="Arsenal vs Manchester City - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Arsenal vs Manchester City - CH 2 [12:30 PM ET]
-https://play.aarray.cn/rrty/hd-zh-1-4558528_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Arsenal_vs_Manchester_City___CH_3" tvg-name="Arsenal vs Manchester City - CH 3" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Arsenal vs Manchester City - CH 3 [12:30 PM ET]
 https://www.rtmpcdn.com/live/migu1.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="Arsenal_vs_Manchester_City___CH_2" tvg-name="Arsenal vs Manchester City - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Arsenal vs Manchester City - CH 2 [12:30 PM ET]
+https://play.aarray.cn/rrty/hd-zh-1-4558528_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
 #EXTINF:-1 tvg-id="Wehen_vs_Meppen" tvg-name="Wehen vs Meppen" tvg-logo="https://pbs.twimg.com/profile_images/1921193789244256258/tbBMT3R-_400x400.jpg" group-title="German 3 liga",Wehen vs Meppen [11:30 AM ET]
 http://193.47.62.41/hls/H999AAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Ingolstadt_vs_Regensburg" tvg-name="Ingolstadt vs Regensburg" tvg-logo="https://pbs.twimg.com/profile_images/1921193789244256258/tbBMT3R-_400x400.jpg" group-title="German 3 liga",Ingolstadt vs Regensburg [2:30 PM ET]
+http://193.47.62.41/hls/QYYYAAAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Freiburg_vs_RB_Leipzig___CH_1" tvg-name="Freiburg vs RB Leipzig - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="German Bundesliga",Freiburg vs RB Leipzig - CH 1 [10:30 AM ET]
 http://193.47.62.41/hls/A444AAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -99,6 +108,12 @@ http://193.47.62.41/hls/7IIIAAAAQQQQQ.m3u8|referer=http://www.fawanews.sc/|user-
 
 #EXTINF:-1 tvg-id="Hoffenheim_vs_Augsburg___CH_2" tvg-name="Hoffenheim vs Augsburg - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="German Bundesliga",Hoffenheim vs Augsburg - CH 2 [12:30 PM ET]
 https://www.rtmpcdn.com/live/3b476262-b729-4ef2-8c8f-399552cdb1f9.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Borussia_Dortmund_vs_Bayer_Leverkusen___CH_1" tvg-name="Borussia Dortmund vs Bayer Leverkusen - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="German Bundesliga",Borussia Dortmund vs Bayer Leverkusen - CH 1 [2:30 PM ET]
+http://193.47.62.41/hls/QYYYAAAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Borussia_Dortmund_vs_Bayer_Leverkusen___CH_2" tvg-name="Borussia Dortmund vs Bayer Leverkusen - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="German Bundesliga",Borussia Dortmund vs Bayer Leverkusen - CH 2 [2:30 PM ET]
+https://www.rtmpcdn.com/live/0fe23171-b649-4294-afd5-f21ddf346341.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Atromitos_vs_Panathinaikos___CH_1" tvg-name="Atromitos vs Panathinaikos - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/507081100246519808/ZWpIsC8C_400x400.png" group-title="Greece Super League",Atromitos vs Panathinaikos - CH 1 [11:00 AM ET]
 http://193.47.62.41/hls/J777A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -121,14 +136,17 @@ https://www.rtmpcdn.com/live/20804c47-f3ca-4931-b5e1-0d9f29935a7d.m3u8|referer=h
 #EXTINF:-1 tvg-id="Paks_vs_Puskas_Academy" tvg-name="Paks vs Puskas Academy" tvg-logo="https://pbs.twimg.com/profile_images/1619022597298995203/iCFS2Ka1_400x400.jpg" group-title="Hungary NB 1 Liga",Paks vs Puskas Academy [11:30 AM ET]
 http://193.47.62.41/hls/H999AAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="AS_Roma_vs_Monza___CH_1" tvg-name="AS Roma vs Monza - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="Italy Serie A",AS Roma vs Monza - CH 1 [1:00 PM ET]
-http://193.47.62.41/hls/FUUUUAAAAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="AS_Roma_vs_Monza___CH_2" tvg-name="AS Roma vs Monza - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="Italy Serie A",AS Roma vs Monza - CH 2 [1:00 PM ET]
 https://www.rtmpcdn.com/live/a9069a11-fe7b-4ec9-804d-da6c5011a100.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="AS_Roma_vs_Monza___CH_1" tvg-name="AS Roma vs Monza - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="Italy Serie A",AS Roma vs Monza - CH 1 [1:00 PM ET]
+http://193.47.62.41/hls/FUUUUAAAAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
 #EXTINF:-1 tvg-id="Sampdoria_vs_Cremonese" tvg-name="Sampdoria vs Cremonese" tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Italy Serie B",Sampdoria vs Cremonese [12:15 PM ET]
 http://193.47.62.41/hls/7IIIAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Arezzo_vs_Pisa" tvg-name="Arezzo vs Pisa" tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Italy Serie B",Arezzo vs Pisa [2:30 PM ET]
+http://193.47.62.41/hls/QYYYAAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Toulouse_vs_Rennes___CH_1" tvg-name="Toulouse vs Rennes - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2001308712338677763/0Mhm_woy_400x400.jpg" group-title="Ligue 1 France",Toulouse vs Rennes - CH 1 [12:15 PM ET]
 http://193.47.62.41/hls/7IIIAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
