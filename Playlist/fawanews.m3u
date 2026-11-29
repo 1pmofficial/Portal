@@ -1,8 +1,8 @@
 #EXTM3U
-#PLAYLIST: The TV App - November 28, 2026 at 08:30 PM EST
+#PLAYLIST: The TV App - November 28, 2026 at 09:00 PM EST
 # Total categories: 20
-# Total events: 81
-# Working streams: 81
+# Total events: 83
+# Working streams: 83
 
 #EXTINF:-1 tvg-id="" tvg-name="1 Pix Media" tvg-logo="https://is.gd/trrPai" group-title="1 Pix Media",Brought to you by 1 Pix Media
 http://1pixmedia.better-than.tv/video.mp4
@@ -52,8 +52,11 @@ http://193.47.62.41/hls/cfffAAAAAA.m3u8|referer=http://www.fawanews.sc/|user-age
 #EXTINF:-1 tvg-id="FC_Cincinnati_vs_Nashville_SC___CH_2" tvg-name="FC Cincinnati vs Nashville SC - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1905305167571906561/uf8ZOlCD_400x400.jpg" group-title="MLS League",FC Cincinnati vs Nashville SC - CH 2 [7:30 PM ET]
 https://www.rtmpcdn.com/live/b57e8758-7025-4fbd-8ed8-6150e0c27527.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Los_Angeles_FC_vs_St_Louis_City" tvg-name="Los Angeles FC vs St Louis City" tvg-logo="https://pbs.twimg.com/profile_images/1905305167571906561/uf8ZOlCD_400x400.jpg" group-title="MLS League",Los Angeles FC vs St Louis City [9:30 PM ET]
+#EXTINF:-1 tvg-id="Los_Angeles_FC_vs_St_Louis_City___CH_1" tvg-name="Los Angeles FC vs St Louis City - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/1905305167571906561/uf8ZOlCD_400x400.jpg" group-title="MLS League",Los Angeles FC vs St Louis City - CH 1 [9:30 PM ET]
 http://193.47.62.55/hls/RFRFRFAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Los_Angeles_FC_vs_St_Louis_City___CH_2" tvg-name="Los Angeles FC vs St Louis City - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1905305167571906561/uf8ZOlCD_400x400.jpg" group-title="MLS League",Los Angeles FC vs St Louis City - CH 2 [9:30 PM ET]
+https://www.rtmpcdn.com/live/56404320-8fb9-4bf0-ac19-bc8233805c0e.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Portland_Timbers_vs_FC_Dallas" tvg-name="Portland Timbers vs FC Dallas" tvg-logo="https://pbs.twimg.com/profile_images/1905305167571906561/uf8ZOlCD_400x400.jpg" group-title="MLS League",Portland Timbers vs FC Dallas [11:45 PM ET]
 http://193.47.62.55/hls/RFRFRFAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -70,35 +73,23 @@ http://193.47.62.55/hls/RFRFRFAAA.m3u8|referer=http://www.fawanews.sc/|user-agen
 #EXTINF:-1 tvg-id="Club_America_vs_Monterrey" tvg-name="Club America vs Monterrey" tvg-logo="https://pbs.twimg.com/profile_images/1941196531563917312/oCTwaJFB_400x400.jpg" group-title="Mexico Liga MX",Club America vs Monterrey [11:10 PM ET]
 http://193.47.62.55/hls/RFRFRFAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Charlotte_Hornets_vs_Brooklyn_Nets___CH_1" tvg-name="Charlotte Hornets vs Brooklyn Nets - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Charlotte Hornets vs Brooklyn Nets - CH 1 [7:00 PM ET]
-http://193.47.62.44/hls/cfffAAAAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Charlotte_Hornets_vs_Brooklyn_Nets___CH_2" tvg-name="Charlotte Hornets vs Brooklyn Nets - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Charlotte Hornets vs Brooklyn Nets - CH 2 [7:00 PM ET]
-https://www.rtmpcdn.com/live/fbeaa2d6-2675-443d-ad6e-f6407f43de5a.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Chicago_Bulls_vs_Indiana_Pacers___CH_1" tvg-name="Chicago Bulls vs Indiana Pacers - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Chicago Bulls vs Indiana Pacers - CH 1 [9:00 PM ET]
-http://193.47.62.50/hls/GYYY.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="Milwaukee_Bucks_vs_Oklahoma_City_Thunder___CH_1" tvg-name="Milwaukee Bucks vs Oklahoma City Thunder - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Milwaukee Bucks vs Oklahoma City Thunder - CH 1 [9:00 PM ET]
+http://193.47.62.50/hls/GYYYQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Chicago_Bulls_vs_Indiana_Pacers___CH_2" tvg-name="Chicago Bulls vs Indiana Pacers - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Chicago Bulls vs Indiana Pacers - CH 2 [9:00 PM ET]
 https://www.rtmpcdn.com/live/5475ffaa-79b0-4443-9300-2f6d2886fe79.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="Chicago_Bulls_vs_Indiana_Pacers___CH_1" tvg-name="Chicago Bulls vs Indiana Pacers - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Chicago Bulls vs Indiana Pacers - CH 1 [9:00 PM ET]
+http://193.47.62.50/hls/GYYY.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
 #EXTINF:-1 tvg-id="Milwaukee_Bucks_vs_Oklahoma_City_Thunder___CH_2" tvg-name="Milwaukee Bucks vs Oklahoma City Thunder - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Milwaukee Bucks vs Oklahoma City Thunder - CH 2 [9:00 PM ET]
 https://www.rtmpcdn.com/live/d7938fb6-075a-4877-8e69-3a9e6d832ca8.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Milwaukee_Bucks_vs_Oklahoma_City_Thunder___CH_1" tvg-name="Milwaukee Bucks vs Oklahoma City Thunder - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Milwaukee Bucks vs Oklahoma City Thunder - CH 1 [9:00 PM ET]
-http://193.47.62.50/hls/GYYYQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Houston_Rockets_vs_Philadelphia_76ers___CH_1" tvg-name="Houston Rockets vs Philadelphia 76ers - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Houston Rockets vs Philadelphia 76ers - CH 1 [9:40 PM ET]
 http://193.47.62.44/hls/GYYYQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Houston_Rockets_vs_Philadelphia_76ers___CH_2" tvg-name="Houston Rockets vs Philadelphia 76ers - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Houston Rockets vs Philadelphia 76ers - CH 2 [9:40 PM ET]
 https://www.rtmpcdn.com/live/48d3f37c-f4bc-46f1-8538-c86a2a239d7e.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Washington_Wizards_vs_Orlando_Magic___CH_1" tvg-name="Washington Wizards vs Orlando Magic - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Washington Wizards vs Orlando Magic - CH 1 [6:00 PM ET]
-http://193.47.62.50/hls/vrvrvr.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Washington_Wizards_vs_Orlando_Magic___CH_2" tvg-name="Washington Wizards vs Orlando Magic - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Washington Wizards vs Orlando Magic - CH 2 [6:00 PM ET]
-https://www.rtmpcdn.com/live/381d9e69-dfab-4c0e-9ef4-ce5ed5735e28.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Colorado_State_Rams_vs_Boise_State" tvg-name="Colorado State Rams vs Boise State" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="NCAA American Football",Colorado State Rams vs Boise State [7:00 PM ET]
 http://193.47.62.41/hls/cfff.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -123,6 +114,21 @@ http://193.47.62.41/hls/JPPPAAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agen
 
 #EXTINF:-1 tvg-id="Alabama_vs_Auburn" tvg-name="Alabama vs Auburn" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="NCAA American Football",Alabama vs Auburn [8:30 PM ET]
 http://193.47.62.41/hls/JPPPAAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Arizona_vs_Arizona_State" tvg-name="Arizona vs Arizona State" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="NCAA American Football",Arizona vs Arizona State [10:00 PM ET]
+http://193.47.62.41/hls/JPPPAAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="UNLV_Rebels_vs_Nevada" tvg-name="UNLV Rebels vs Nevada" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="NCAA American Football",UNLV Rebels vs Nevada [10:00 PM ET]
+http://193.47.62.41/hls/JPPP.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Utah_State_vs_Texas_State_Bobcats" tvg-name="Utah State vs Texas State Bobcats" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="NCAA American Football",Utah State vs Texas State Bobcats [10:30 PM ET]
+http://193.47.62.41/hls/cfff.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Houston_vs_Baylor" tvg-name="Houston vs Baylor" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="NCAA American Football",Houston vs Baylor [10:30 PM ET]
+http://193.47.62.41/hls/JPPPAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Fresno_State_vs_Oregon_State" tvg-name="Fresno State vs Oregon State" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="NCAA American Football",Fresno State vs Oregon State [11:00 PM ET]
+http://193.47.62.41/hls/A666A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Rice_vs_Army" tvg-name="Rice vs Army" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="NCAA American Football",Rice vs Army [3:00 PM ET]
 http://193.47.62.41/hls/F888AAAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
