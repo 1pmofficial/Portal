@@ -1,14 +1,17 @@
 #EXTM3U
-#PLAYLIST: The TV App - November 29, 2026 at 07:00 AM EST
-# Total categories: 26
-# Total events: 40
-# Working streams: 37
+#PLAYLIST: The TV App - November 29, 2026 at 07:30 AM EST
+# Total categories: 28
+# Total events: 43
+# Working streams: 41
 
 #EXTINF:-1 tvg-id="" tvg-name="1 Pix Media" tvg-logo="https://is.gd/trrPai" group-title="1 Pix Media",Brought to you by 1 Pix Media
 http://1pixmedia.better-than.tv/video.mp4
 
 #EXTINF:-1 tvg-id="Shamakhi_vs_Gabala" tvg-name="Shamakhi vs Gabala" tvg-logo="https://pbs.twimg.com/profile_images/1873968841010696192/yx1G4Day_400x400.jpg" group-title="Azerbaijan Premier League",Shamakhi vs Gabala [6:30 AM ET]
 http://193.47.62.41/hls/XAXAXAQQQQQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Jordan_vs_Australia" tvg-name="Jordan vs Australia" tvg-logo="https://pbs.twimg.com/profile_images/2065452076625174528/4EuZY8eP.jpg" group-title="Basketball World Cup",Jordan vs Australia [7:00 AM ET]
+http://193.47.62.41/hls/KIKIKI.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="STVV_vs_Genk" tvg-name="STVV vs Genk" tvg-logo="https://pbs.twimg.com/profile_images/2121332331101184000/TsEw55VA.jpg" group-title="Belgium Pro League",STVV vs Genk [8:30 AM ET]
 http://193.47.62.41/hls/RR111AAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -37,14 +40,23 @@ https://www.rtmpcdn.com/live/a974c9d6-e742-4eeb-8c3f-06988af2861a.m3u8|referer=h
 #EXTINF:-1 tvg-id="Swansea_City_vs_Cardiff_City___CH_1" tvg-name="Swansea City vs Cardiff City - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Swansea City vs Cardiff City - CH 1 [8:00 AM ET]
 http://193.47.62.41/hls/RR111A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="Swansea_City_vs_Cardiff_City___CH_2" tvg-name="Swansea City vs Cardiff City - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="English Championship",Swansea City vs Cardiff City - CH 2 [8:00 AM ET]
+https://www.rtmpcdn.com/live/24c40224-7c2b-4b0b-81f6-23f175df78f3.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
 #EXTINF:-1 tvg-id="Everton_vs_Liverpool___CH_2" tvg-name="Everton vs Liverpool - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="English Premier League",Everton vs Liverpool - CH 2 [8:00 AM ET]
-https://www.rtmpcdn.com/live/migu1.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://play.aarray.cn/rrty/hd-zh-1-4558536_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="FIA_Formula_2_Qatar" tvg-name="FIA Formula 2 Qatar" tvg-logo="https://pbs.twimg.com/profile_images/2061372235508494338/LKV69QHd_400x400.jpg" group-title="FIA Formula 2",FIA Formula 2 Qatar [8:00 AM ET]
+http://193.47.62.41/hls/KIKIKIA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Magdeburg_vs_Cottbus" tvg-name="Magdeburg vs Cottbus" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="German 2 Bundesliga",Magdeburg vs Cottbus [8:30 AM ET]
 http://193.47.62.41/hls/RR111AAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Greuther_Furth_vs_Arminia_Bielefeld" tvg-name="Greuther Furth vs Arminia Bielefeld" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="German 2 Bundesliga",Greuther Furth vs Arminia Bielefeld [8:30 AM ET]
 http://193.47.62.41/hls/RR111AAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Braunschweig_vs_Wolfsburg" tvg-name="Braunschweig vs Wolfsburg" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="German 2 Bundesliga",Braunschweig vs Wolfsburg [8:30 AM ET]
+http://193.47.62.41/hls/7IIIAAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Viktoria_Koln_vs_Fortuna_Koln" tvg-name="Viktoria Koln vs Fortuna Koln" tvg-logo="https://pbs.twimg.com/profile_images/1921193789244256258/tbBMT3R-_400x400.jpg" group-title="German 3 liga",Viktoria Koln vs Fortuna Koln [8:30 AM ET]
 http://193.47.62.41/hls/RR111AAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -76,11 +88,11 @@ http://193.47.62.41/hls/XAXAXAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent
 #EXTINF:-1 tvg-id="FK_Rostov_vs_Krasnodar" tvg-name="FK Rostov vs Krasnodar" tvg-logo="https://pbs.twimg.com/profile_images/1545782175299141632/ppDZ15zM_400x400.jpg" group-title="Russia Premier League",FK Rostov vs Krasnodar [8:15 AM ET]
 http://193.47.62.41/hls/RR111AAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Tampines_vs_FC_Jurong" tvg-name="Tampines vs FC Jurong" tvg-logo="https://pbs.twimg.com/profile_images/2100153089596772352/6HafEL9x_400x400.png" group-title="Singapore Premier League",Tampines vs FC Jurong [7:30 AM ET]
-http://193.47.62.41/hls/D222A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Young_Lions_vs_Lion_City" tvg-name="Young Lions vs Lion City" tvg-logo="https://pbs.twimg.com/profile_images/2100153089596772352/6HafEL9x_400x400.png" group-title="Singapore Premier League",Young Lions vs Lion City [7:30 AM ET]
 http://193.47.62.41/hls/D222AAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Tampines_vs_FC_Jurong" tvg-name="Tampines vs FC Jurong" tvg-logo="https://pbs.twimg.com/profile_images/2100153089596772352/6HafEL9x_400x400.png" group-title="Singapore Premier League",Tampines vs FC Jurong [7:30 AM ET]
+http://193.47.62.41/hls/D222A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Sukhothai_vs_Bangkok_Utd" tvg-name="Sukhothai vs Bangkok Utd" tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="Thailand Thai league 1",Sukhothai vs Bangkok Utd [7:00 AM ET]
 http://193.47.62.41/hls/D111.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
