@@ -1,8 +1,8 @@
 #EXTM3U
-#PLAYLIST: The TV App - December 01, 2026 at 11:30 AM EST
-# Total categories: 8
-# Total events: 26
-# Working streams: 13
+#PLAYLIST: The TV App - December 01, 2026 at 12:30 PM EST
+# Total categories: 15
+# Total events: 33
+# Working streams: 31
 
 #EXTINF:-1 tvg-id="" tvg-name="1 Pix Media" tvg-logo="https://is.gd/trrPai" group-title="1 Pix Media",Brought to you by 1 Pix Media
 http://1pixmedia.better-than.tv/video.mp4
@@ -10,20 +10,53 @@ http://1pixmedia.better-than.tv/video.mp4
 #EXTINF:-1 tvg-id="Turan_Tovuz_vs_FK_Kapaz_Ganca" tvg-name="Turan Tovuz vs FK Kapaz Ganca" tvg-logo="https://pbs.twimg.com/profile_images/1873968841010696192/yx1G4Day_400x400.jpg" group-title="Azerbaijan Cup",Turan Tovuz vs FK Kapaz Ganca [11:00 AM ET]
 http://193.47.62.41/hls/J000QQq.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="Radnik_Bijeljina_vs_Celik_Zenica" tvg-name="Radnik Bijeljina vs Celik Zenica" tvg-logo="https://pbs.twimg.com/profile_images/474124902702657536/j0UJNMZa_400x400.jpeg" group-title="Bosnia and Herzegovina Premier League",Radnik Bijeljina vs Celik Zenica [1:00 PM ET]
+http://193.47.62.41/hls/ktttaaa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="AEK_Larnaca_vs_AEL_Limassol" tvg-name="AEK Larnaca vs AEL Limassol" tvg-logo="https://pbs.twimg.com/profile_images/1978338933776826368/DTET5XRH_400x400.jpg" group-title="Cyprus League",AEK Larnaca vs AEL Limassol [1:00 PM ET]
+http://193.47.62.44/hls/ktttaaaa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Waalwijk_vs_Cambuur" tvg-name="Waalwijk vs Cambuur" tvg-logo="https://pbs.twimg.com/profile_images/1100735945916248064/hFs16Vt6_400x400.png" group-title="Dutch KNVB Beker",Waalwijk vs Cambuur [1:45 PM ET]
+http://193.47.62.59/hls/YRRRRA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
 #EXTINF:-1 tvg-id="National_Bank_Egypt_vs_Smouha" tvg-name="National Bank Egypt vs Smouha" tvg-logo="https://pbs.twimg.com/profile_images/2090760904300191744/7RQN89Kd_400x400.jpg" group-title="Egypt Premier League",National Bank Egypt vs Smouha [11:00 AM ET]
 http://193.47.62.41/hls/J000Q.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Dila_Gori_vs_FC_Samgurali_Tskhaltubo" tvg-name="Dila Gori vs FC Samgurali Tskhaltubo" tvg-logo="https://pbs.twimg.com/profile_images/1825848604407275520/wi-U3cyM_400x400.jpg" group-title="Georgia Liga",Dila Gori vs FC Samgurali Tskhaltubo [11:00 AM ET]
 http://193.47.62.59/hls/ruuu.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+#EXTINF:-1 tvg-id="Stuttgart_vs_SG_Dynamo_Dresden___CH_1" tvg-name="Stuttgart vs SG Dynamo Dresden - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/1755197625861623808/cRJBmFWR_400x400.jpg" group-title="German DFB Pokal",Stuttgart vs SG Dynamo Dresden - CH 1 [1:00 PM ET]
+http://193.47.62.59/hls/LOOOA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Holstein_Kiel_vs_FC_Koln___CH_2" tvg-name="Holstein Kiel vs FC Koln - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1755197625861623808/cRJBmFWR_400x400.jpg" group-title="German DFB Pokal",Holstein Kiel vs FC Koln - CH 2 [1:00 PM ET]
+https://www.rtmpcdn.com/live/ce31aadb-79e2-4e35-91f5-968541ca86f5.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Stuttgart_vs_SG_Dynamo_Dresden___CH_2" tvg-name="Stuttgart vs SG Dynamo Dresden - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1755197625861623808/cRJBmFWR_400x400.jpg" group-title="German DFB Pokal",Stuttgart vs SG Dynamo Dresden - CH 2 [1:00 PM ET]
+https://www.rtmpcdn.com/live/5f475525-0b0c-44d8-b985-1f71ad951a98.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Holstein_Kiel_vs_FC_Koln___CH_1" tvg-name="Holstein Kiel vs FC Koln - CH 1" tvg-logo="https://pbs.twimg.com/profile_images/1755197625861623808/cRJBmFWR_400x400.jpg" group-title="German DFB Pokal",Holstein Kiel vs FC Koln - CH 1 [1:00 PM ET]
+http://193.47.62.59/hls/LOOO.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Ironi_Tiberias_vs_Hap_Ramat_Gan" tvg-name="Ironi Tiberias vs Hap Ramat Gan" tvg-logo="https://pbs.twimg.com/profile_images/1344253261650530304/NhvOsx8h_400x400.png" group-title="Israel Ligat ha'Al",Ironi Tiberias vs Hap Ramat Gan [1:30 PM ET]
+http://193.47.62.59/hls/YRRRR.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Maccabi_Petah_Tikva_vs_Hapoel_Petah_Tikva" tvg-name="Maccabi Petah Tikva vs Hapoel Petah Tikva" tvg-logo="https://pbs.twimg.com/profile_images/1344253261650530304/NhvOsx8h_400x400.png" group-title="Israel Ligat ha'Al",Maccabi Petah Tikva vs Hapoel Petah Tikva [1:45 PM ET]
+http://193.47.62.59/hls/YRRRRAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Hapoel_Jerusalem_vs_Hapoel_Haifa" tvg-name="Hapoel Jerusalem vs Hapoel Haifa" tvg-logo="https://pbs.twimg.com/profile_images/1344253261650530304/NhvOsx8h_400x400.png" group-title="Israel Ligat ha'Al",Hapoel Jerusalem vs Hapoel Haifa [1:45 PM ET]
+http://193.47.62.59/hls/YRRRRAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
 #EXTINF:-1 tvg-id="MotoGP_Grand_Prix_of_Valencia_test" tvg-name="MotoGP Grand Prix of Valencia test" tvg-logo="https://pbs.twimg.com/profile_images/1858245091661324288/g97T9wjl_400x400.jpg" group-title="MotoGP",MotoGP Grand Prix of Valencia test [4:00 AM ET]
 http://193.47.62.41/hls/FRFRFRVs.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Petrolul_vs_Sepsi_Sf_Gheorghe" tvg-name="Petrolul vs Sepsi Sf Gheorghe" tvg-logo="https://pbs.twimg.com/profile_images/1542967955742498816/dJ9DwIEs_400x400.jpg" group-title="Romania Copa",Petrolul vs Sepsi Sf Gheorghe [11:00 AM ET]
+http://193.47.62.41/hls/J000.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Concordia_Chiajna_vs_CFR_Cluj" tvg-name="Concordia Chiajna vs CFR Cluj" tvg-logo="https://pbs.twimg.com/profile_images/1542967955742498816/dJ9DwIEs_400x400.jpg" group-title="Romania Copa",Concordia Chiajna vs CFR Cluj [11:00 AM ET]
 http://193.47.62.41/hls/J000QQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Petrolul_vs_Sepsi_Sf_Gheorghe" tvg-name="Petrolul vs Sepsi Sf Gheorghe" tvg-logo="https://pbs.twimg.com/profile_images/1542967955742498816/dJ9DwIEs_400x400.jpg" group-title="Romania Copa",Petrolul vs Sepsi Sf Gheorghe [11:00 AM ET]
-http://193.47.62.41/hls/J000.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="Pohronie_vs_Slovan_Bratislava" tvg-name="Pohronie vs Slovan Bratislava" tvg-logo="https://pbs.twimg.com/profile_images/1675145822843944961/Nrv2TM-g_400x400.jpg" group-title="Slovakia Cup",Pohronie vs Slovan Bratislava [12:00 PM ET]
+http://193.47.62.41/hls/kttt.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Snooker_UK_Championship___Table_1" tvg-name="Snooker UK Championship - Table 1" tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg" group-title="Snooker",Snooker UK Championship - Table 1 [9:00 AM ET]
 http://193.47.62.41/hls/SASASAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -33,6 +66,27 @@ http://193.47.62.41/hls/SASASAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent
 
 #EXTINF:-1 tvg-id="Isparta_32_Spor_vs_Alanyaspor" tvg-name="Isparta 32 Spor vs Alanyaspor" tvg-logo="https://pbs.twimg.com/profile_images/1640292682609180674/tVFOSQj3_400x400.jpg" group-title="Turkey Cup",Isparta 32 Spor vs Alanyaspor [11:00 AM ET]
 http://193.47.62.55/hls/GMMMAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Karabuk_Idmanyurdu_vs_Konyaspor" tvg-name="Karabuk Idmanyurdu vs Konyaspor" tvg-logo="https://pbs.twimg.com/profile_images/1640292682609180674/tVFOSQj3_400x400.jpg" group-title="Turkey Cup",Karabuk Idmanyurdu vs Konyaspor [1:30 PM ET]
+http://193.47.62.59/hls/LOOOAQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Slovenia_W_vs_Netherlands_W" tvg-name="Slovenia W vs Netherlands W" tvg-logo="https://pbs.twimg.com/profile_images/2015435508189368320/Qn1UT4oa_400x400.jpg" group-title="Women World Cup Qualifications",Slovenia W vs Netherlands W [12:00 PM ET]
+http://193.47.62.41/hls/kttta.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Uzbekistan_W_vs_Ghana_W" tvg-name="Uzbekistan W vs Ghana W" tvg-logo="https://pbs.twimg.com/profile_images/2015435508189368320/Qn1UT4oa_400x400.jpg" group-title="Women World Cup Qualifications",Uzbekistan W vs Ghana W [12:30 PM ET]
+http://193.47.62.41/hls/ktttaa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Finland_W_vs_Italy_W" tvg-name="Finland W vs Italy W" tvg-logo="https://pbs.twimg.com/profile_images/2015435508189368320/Qn1UT4oa_400x400.jpg" group-title="Women World Cup Qualifications",Finland W vs Italy W [12:30 PM ET]
+http://193.47.62.41/hls/ktttaa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Ukraine_W_vs_England_W" tvg-name="Ukraine W vs England W" tvg-logo="https://pbs.twimg.com/profile_images/2015435508189368320/Qn1UT4oa_400x400.jpg" group-title="Women World Cup Qualifications",Ukraine W vs England W [1:00 PM ET]
+http://193.47.62.59/hls/LOOOAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Portugal_W_vs_Iceland_W" tvg-name="Portugal W vs Iceland W" tvg-logo="https://pbs.twimg.com/profile_images/2015435508189368320/Qn1UT4oa_400x400.jpg" group-title="Women World Cup Qualifications",Portugal W vs Iceland W [1:00 PM ET]
+http://193.47.62.59/hls/LOOOAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Poland_W_vs_Ireland_W" tvg-name="Poland W vs Ireland W" tvg-logo="https://pbs.twimg.com/profile_images/2015435508189368320/Qn1UT4oa_400x400.jpg" group-title="Women World Cup Qualifications",Poland W vs Ireland W [1:00 PM ET]
+http://193.47.62.59/hls/LOOOAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Greece_U17_vs_Ecuador_U17" tvg-name="Greece U17 vs Ecuador U17" tvg-logo="https://pbs.twimg.com/profile_images/1969536164278226944/e28p665b.jpg" group-title="World Cup U17",Greece U17 vs Ecuador U17 [10:30 AM ET]
 http://193.47.62.55/hls/G555AAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
