@@ -1,14 +1,17 @@
 #EXTM3U
-#PLAYLIST: The TV App - December 04, 2026 at 10:30 PM EST
-# Total categories: 9
-# Total events: 23
-# Working streams: 23
+#PLAYLIST: The TV App - December 04, 2026 at 11:00 PM EST
+# Total categories: 10
+# Total events: 22
+# Working streams: 22
 
 #EXTINF:-1 tvg-id="" tvg-name="1 Pix Media" tvg-logo="https://is.gd/trrPai" group-title="1 Pix Media",Brought to you by 1 Pix Media
 http://1pixmedia.better-than.tv/video.mp4
 
 #EXTINF:-1 tvg-id="BKFC_Fight_Night___Pague_vs_Richman" tvg-name="BKFC Fight Night : Pague vs Richman" tvg-logo="https://pbs.twimg.com/profile_images/1940954590309957632/wkD83W5C.jpg" group-title="BKFC Fight Night",BKFC Fight Night : Pague vs Richman [10:00 PM ET]
 http://193.47.62.41/hls/KMMM.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Boxing___Angel_Patron_Cruz_vs_Jose_Garcia_Rodriguez" tvg-name="Boxing : Angel Patron Cruz vs Jose Garcia Rodriguez" tvg-logo="https://pbs.twimg.com/profile_images/1286085471177781250/NoQS24sO_400x400.jpg" group-title="Boxing",Boxing : Angel Patron Cruz vs Jose Garcia Rodriguez [11:00 PM ET]
+http://193.47.62.55/hls/AAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Golf_Australian_Open" tvg-name="Golf Australian Open" tvg-logo="https://pbs.twimg.com/profile_images/1964862880098230272/IVqwrxfj.jpg" group-title="Golf",Golf Australian Open [9:00 PM ET]
 http://193.47.62.41/hls/afffa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -40,17 +43,11 @@ http://193.47.62.55/hls/F999A.m3u8|referer=http://www.fawanews.sc/|user-agent=Mo
 #EXTINF:-1 tvg-id="Dallas_Mavericks_vs_San_Antonio_Spurs___CH_2" tvg-name="Dallas Mavericks vs San Antonio Spurs - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="NBA Basketball",Dallas Mavericks vs San Antonio Spurs - CH 2 [10:30 PM ET]
 https://live01-cn-ali.kdptepw.cn/live/28466045_tsc.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Liberty_Flames_vs_Jacksonville_State" tvg-name="Liberty Flames vs Jacksonville State" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="NCAA American Football",Liberty Flames vs Jacksonville State [7:00 PM ET]
-http://193.47.62.41/hls/DIIIA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Georgia_Southern_vs_Louisiana_Tech" tvg-name="Georgia Southern vs Louisiana Tech" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="NCAA American Football",Georgia Southern vs Louisiana Tech [8:00 PM ET]
-http://193.47.62.44/hls/DIIIAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="Utah_vs_Texas_Tech" tvg-name="Utah vs Texas Tech" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="NCAA American Football",Utah vs Texas Tech [9:00 PM ET]
+http://193.47.62.59/hls/DIIIAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="Boise_State_vs_San_Diego_State" tvg-name="Boise State vs San Diego State" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="NCAA American Football",Boise State vs San Diego State [9:00 PM ET]
 http://193.47.62.59/hls/DIIIAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Utah_vs_Texas_Tech" tvg-name="Utah vs Texas Tech" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="NCAA American Football",Utah vs Texas Tech [9:00 PM ET]
-http://193.47.62.59/hls/DIIIAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
 #EXTINF:-1 tvg-id="New_Mexico_vs_North_Dakota_State" tvg-name="New Mexico vs North Dakota State" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="NCAA American Football",New Mexico vs North Dakota State [10:00 PM ET]
 http://193.47.62.50/hls/DIIIAAAQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -70,8 +67,8 @@ http://193.47.62.50/hls/DIIIAAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-age
 #EXTINF:-1 tvg-id="Jeju_SK_vs_Bucheon_FC_1995" tvg-name="Jeju SK vs Bucheon FC 1995" tvg-logo="https://pbs.twimg.com/profile_images/1763114038995849216/nqmsZCnm_400x400.jpg" group-title="South Korea K League",Jeju SK vs Bucheon FC 1995 [1:00 AM ET]
 http://193.47.62.55/hls/KDDDAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
-#EXTINF:-1 tvg-id="Gimcheon_Sangmu_vs_Pohang" tvg-name="Gimcheon Sangmu vs Pohang" tvg-logo="https://pbs.twimg.com/profile_images/1763114038995849216/nqmsZCnm_400x400.jpg" group-title="South Korea K League",Gimcheon Sangmu vs Pohang [1:00 AM ET]
-http://193.47.62.55/hls/KDDDAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
 #EXTINF:-1 tvg-id="Anyang_vs_Gwangju_FC" tvg-name="Anyang vs Gwangju FC" tvg-logo="https://pbs.twimg.com/profile_images/1763114038995849216/nqmsZCnm_400x400.jpg" group-title="South Korea K League",Anyang vs Gwangju FC [1:00 AM ET]
 http://193.47.62.55/hls/KDDDA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+
+#EXTINF:-1 tvg-id="Gimcheon_Sangmu_vs_Pohang" tvg-name="Gimcheon Sangmu vs Pohang" tvg-logo="https://pbs.twimg.com/profile_images/1763114038995849216/nqmsZCnm_400x400.jpg" group-title="South Korea K League",Gimcheon Sangmu vs Pohang [1:00 AM ET]
+http://193.47.62.55/hls/KDDDAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
